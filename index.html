@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#241b29">
+  <title>Just for You 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="letter-screen" class="screen">
+    <section class="letter-wrap">
+      <h1>💌 Sana Küçük Bir Mektup</h1>
+      <article class="letter">
+        <p>Bazen kelimeler anlatmaya yetmez...</p>
+        <p>Bu küçük sürpriz, yüzünde bir tebessüm<br>
+        oluşturabilmek için hazırlandı.</p>
+        <p>Şimdi küçük bir sürpriz seni bekliyor. ❤️</p>
+      </article>
+      <button id="open-button">TAMAM ❤️</button>
+    </section>
+  </main>
+
+  <main id="bouquet-screen" class="screen hidden">
+    <div class="bouquet-heading">Senin İçin... 💐</div>
+    <p class="bouquet-note">En güzel çiçekler bile senin gülüşün kadar güzel değil. ❤️</p>
+    <canvas id="bouquet" aria-label="Dönen lilyum ve gül buketi animasyonu"></canvas>
+    <div class="hint">Buket kendi etrafında dönüyor ✨</div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
