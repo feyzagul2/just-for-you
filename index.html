@@ -7,23 +7,45 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <main id="ekran" class="ekran">
+    <h1 id="baslik">🥚 Sana Küçük Bir Sürpriz</h1>
 
-  <main id="mektupEkrani" class="ekran">
-    <h1 id="baslik">💌 Sana Küçük Bir Mektup</h1>
-
-    <div id="mektup" class="mektup">
-      <p>Bazen kelimeler anlatmaya yetmez...</p>
-      <p>Bu küçük sürpriz, yüzünde bir tebessüm<br>oluşturabilmek için hazırlandım <br> seninle nice maceralara gitmek dileğiyle bacım.</p>
-      <p>Şimdi küçük bir sürpriz seni bekliyor. ❤️</p>
+    <div id="sahne">
+      <svg id="yumurta" viewBox="0 0 200 260" aria-label="Sürpriz yumurta">
+        <defs>
+          <linearGradient id="kabuk" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#a8683f"/><stop offset="1" stop-color="#4a2514"/>
+          </linearGradient>
+          <clipPath id="ust"><polygon points="-20,-20 220,-20 220,145 190,145 160,120 130,152 100,125 70,155 40,120 10,140 -20,140"/></clipPath>
+          <clipPath id="alt"><polygon points="-20,140 10,140 40,120 70,155 100,125 130,152 160,120 190,145 220,145 220,280 -20,280"/></clipPath>
+          <g id="art">
+            <path d="M100 10C150 10 185 90 185 150C185 210 148 250 100 250C52 250 15 210 15 150C15 90 50 10 100 10Z" fill="url(#kabuk)"/>
+            <path d="M18 120Q60 96 100 120T182 120L184 160Q140 184 100 160T16 160Z" fill="#fff0f2" opacity=".95"/>
+            <path d="M100 160l-22-22a13 13 0 0 1 22-14a13 13 0 0 1 22 14z" fill="#d77e9c"/>
+            <ellipse cx="68" cy="60" rx="14" ry="30" fill="#fff" opacity=".18" transform="rotate(-20 68 60)"/>
+          </g>
+        </defs>
+        <g id="ustParca" class="parca"><use href="#art" clip-path="url(#ust)"/></g>
+        <g id="altParca" class="parca"><use href="#art" clip-path="url(#alt)"/></g>
+        <g id="catlaklar" fill="none" stroke="#1e0e07" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M10 140L40 120"/><path d="M40 120L70 155"/><path d="M70 155L100 125"/>
+          <path d="M100 125L130 152"/><path d="M130 152L160 120"/><path d="M160 120L190 145"/>
+        </g>
+      </svg>
+      <p id="ipucu">Yumurtaya dokun 👆</p>
     </div>
 
-    <button id="tamam" type="button">TAMAM ❤️</button>
+    <div id="mektup" class="mektup gizli">
+      <p>Bazen kelimeler anlatmaya yetmez...</p>
+      <p>Bu küçük sürpriz, yüzünde bir tebessüm<br>oluşturabilmek için hazırlandı.</p>
+      <p>Şimdi küçük bir sürpriz seni bekliyor. ❤️</p>
+    </div>
+    <button id="tamam" type="button" class="gizli">TAMAM ❤️</button>
   </main>
 
   <section id="buketEkrani" class="gizli">
-    <video id="buket" src="buket.mp4" muted playsinline preload="auto"></video>
+    <video id="buket" src="buket2.mp4" muted playsinline preload="auto"></video>
   </section>
-
   <script src="script.js"></script>
 </body>
 </html>
